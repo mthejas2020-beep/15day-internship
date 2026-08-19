@@ -1,0 +1,27 @@
+ h2{
+    color:rgb(255, 1, 1);
+    background-color: black;
+}
+ h3.one{
+        color: rgb(0, 255, 0);
+        background-color: black;
+}
+h3#demo{
+        color: rgb(111, 0, 255);
+         background-color: black;
+}
+h2:hover{
+        color: rgb(5, 6, 6);
+        background-color: rgb(248, 5, 5);
+}
+h1:hover{
+    color: rgb(255, 251, 1);
+}
+h4{
+    border: 2px solid rgb(255, 0, 0);
+    width: 200px;
+    padding: 50px;
+    margin-left: 100px;
+    margin-top: 100px;
+    
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .active{
+            background-color: black;
+            color: rgb(26, 216, 216);
+        }
+    </style>
+</head>
+<body>
+    <!-- <h1 id="demo" class="active">Hello everyone</h1>
+    <a href="https://www.google.com">go to google</a> -->
+    <button onclick="change()">Click me to change the background</button>
+    <script>
+        // let result = document.querySelector("h1");
+        // result.style.color="red";
+        // console.log(result);
+        // result.textContent = "New text";
+        // result.innerHTML="<span> Hello </span>";
+        // result.classList.add("active");
+        // result.classList.toggle("active");
+        // result.classList.remove("active");
+        // let link = document.querySelector("a");
+        // link.href = "https://www.youtube.com";
+        function change(){
+            document.querySelector("button").classList.toggle("active");
+        }
+    </script>
+</body>
+</html>

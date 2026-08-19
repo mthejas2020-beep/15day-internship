@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thejas Portfolio</title>
+    <link rel="shortcut icon" href="./weather.webp" type="image/x-icon">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0px;
+            padding: 0px;
+            background-color: #f4f7f6;
+            color: #3b3b3b;
+        }
+        .navbar {
+            background-color: #2c3e50;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 5px 30px;
+        }
+        .logo {
+            color: #ffffff;
+        }
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .nav-links a:hover {
+            color: #f39c12;
+        }
+        .hero {
+            background-color: #dcf1f8;
+            text-align: center;
+            padding: 60px;
+        }
+        .hero h1 {
+            font-size: 45px;
+            margin: 10px;
+            color: #2c3e50;
+        }
+        .hero h2 {
+            color: #3498db; 
+        }
+        .hello {
+            font-size: 20px;
+        }
+        .btn { 
+            border: 2px solid #3498db;
+            padding: 10px 20px;
+            background-color: #3490db;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 5px;
+        }
+        .btn:hover {
+            background-color: #1d6fa5;
+            border-color: #1d6fa5;
+        }
+        .btn.outline {
+            background-color: transparent;
+            color: #3498db;
+        }
+        .btn.outline:hover {
+            background-color: #3498db;
+            color: white;
+        }
+        .section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+        .section-title {
+            color: #419294;
+        }
+        .about-container {
+            background-color: white;
+            border: 2px solid #dcdcdc;
+            border-radius: 8px;
+            padding: 20px;
+            width: 700px;
+            margin: auto;
+            text-align: left;
+        }
+        .profile-image {
+            display: block;
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            margin: 0 auto 30px;
+        }
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .skill-card {
+            background-color: #ffffff;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 15px;
+            width: 250px;
+            text-align: left;
+        }
+        .skill-card:hover {
+            border-color: #3498db;
+            background-color: #f9fbfd;
+        }
+        .skill-card h3 {
+            color: #2c3e50;
+        }
+        .project-container {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+        }
+        .project-card {
+            background-color: #ffffff;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 20px;
+            width: 380px;
+            text-align: left;
+        }
+        .project-card:hover {
+            border-color: #2ecc71;
+            background-color: #f6fcf8;
+        }
+        .project-image {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+        .tags {
+            margin-top: 15px;
+            margin-bottom: 25px;
+        }
+        .tags span {
+            border: transparent;
+            background-color: #e2eff0;
+            color: #4a5568;
+            padding: 5px 10px;
+            margin: 3px;
+            border-radius: 4px;
+            font-size: 12px;
+        }
+        .education-card {
+            background-color: white;
+            border: 2px solid #dcdcdc;
+            border-top: 5px solid #3498db;
+            border-radius: 8px;
+            padding: 20px;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        .contact-section {
+            background-color: #e8f4f8;
+        }
+        .contact-info a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        .social-links a {
+            border: transparent;
+            padding: 8px 16px;
+            background-color: #2c3e50;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            margin: 5px;
+        }
+        .social-links a:hover {
+            background-color: #f39c12;
+        }
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;   
+        }
+        .body{
+            background-color:black ;
+            color: white;
+        }
+        /* for light mode */
+        .body{
+            background-color: #419294;
+            color: white;
+        }
+        /* for dark mode */
+        body.dark {
+            background-color: black;
+            color: cyan;
+        }
+        body.dark .navbar {
+            background-color: black;
+            color: azure;
+        }
+        body.dark .logo {
+            color: cornflowerblue;
+        }
+        body.dark .nav-links a {
+            color: aqua;
+        }
+        body.dark .nav-links a:hover {
+            color: red;
+        }
+        body.dark .hero {
+            background: linear-gradient(90deg,rgb(2, 0, 36) 0%,rgb(9, 9, 121) 34%, rgb(255, 0, 51) 100%);
+        }
+        body.dark .hero h1 {
+            color: aqua;
+        }
+        body.dark .hero h2 {
+            color: aqua;
+        }
+        body.dark .hero p {
+            color: white;
+        }
+        body.dark .btn {
+            background-color: rgb(54, 211, 250);
+            color: rgb(4, 4, 53);
+        }
+        body.dark .btn:hover {
+            background-color: transparent;
+            border-color: rgb(54, 211, 250);
+            color: rgb(54, 211, 250);
+        }
+        body.dark .btn.outline {
+            background-color: transparent;
+            border-color: rgb(54, 211, 250);
+            color: rgb(54, 211, 250);
+        }
+        body.dark .btn.outline:hover {
+            background-color: rgb(54, 211, 250);
+            color: rgb(4, 4, 53);
+        }
+        body.dark .section {
+            background-color: black;
+            color: white;
+        }
+        body.dark .section-title {
+            color: aqua;
+        }
+        body.dark .about-container {
+            background-color: #111111;
+            border-color: rgb(54, 211, 250);
+        }
+        body.dark .about-text {
+            color: white;
+        }
+        body.dark .profile-image {
+            border: 3px solid aqua;
+        }
+        body.dark .skill-card {
+            background-color: #111111;
+            border-color: rgb(54, 211, 250);
+            color: white;
+        }
+        body.dark .skill-card:hover {
+            background-color: #1b1b1b;
+            border-color: aqua;
+        }
+        body.dark .skill-card h3 {
+            color: aqua;
+        }
+        body.dark .skill-card p {
+            color: white;
+        }
+        body.dark .project-container {
+            background-color: black;
+        }
+        body.dark .project-card {
+            background-color: #111111;
+            border-color: rgb(54, 211, 250);
+            color: white;
+        }
+        body.dark .project-card:hover {
+            background-color: #1b1b1b;
+            border-color: aqua;
+        }
+        body.dark .project-card h3 {
+            color: darkorange;
+        }
+        body.dark .project-card p {
+            color: white;
+        }
+        body.dark .tags span {
+            background-color: #183b42;
+            color: aqua;
+        }
+        body.dark .education-card {
+            background-color: #111111;
+            border-color: rgb(54, 211, 250);
+            border-top-color: aqua;
+            color: white;
+        }
+        body.dark .education-card h3,
+        body.dark .education-card h4 {
+            color: aqua;
+        }
+        body.dark .education-card p {
+            color: white;
+        }
+        body.dark .contact-section {
+            background: linear-gradient(90deg,rgb(2, 0, 36) 0%,rgb(9, 9, 121) 34%,rgb(255, 0, 51) 100%);
+        }
+        body.dark .contact-info a {
+            color: aqua;
+        }
+        body.dark .social-links a {
+            background-color: black;
+            color: aqua;
+            border: 1px solid aqua;
+        }
+        body.dark .social-links a:hover {
+            background-color: aqua;
+            color: black;
+        }
+        body.dark footer {
+            background-color: black;
+            color: white;
+        }
+        body.dark footer p {
+            color: white;
+        }
+        body.dark footer a {
+            color: aqua !important;
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Welcome</h2>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="theme-toggle">
+                🌞
+            </button>
+        </nav>
+    </header>
+    <!-- HOME / HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="hello">Hello, I'm</p>
+            <h1>Thejas M</h1>
+            <h2>Computer Science Engineering Student</h2>
+            <p>Passionate about web development, programming and technology. I enjoy building creative and user-friendly digital experiences.</p>
+            <div class="buttons">
+                <a href="#projects" class="btn">View My Projects</a>
+                <a href="#contact" class="btn outline">Contact Me</a>
+            </div>
+        </div>
+    </section>
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-container">
+            <img src="./my.jpeg" alt="Thejas M" class="profile-image">
+            <div class="about-text">
+                <p>Hi, I'm Thejas M, a student at Ramaiah University of Applied Sciences with an interest in computer science, web development and technology.</p>
+                <p>I enjoy creating responsive and user-friendly websites. I am interested in learning new technologies and improving my programming and development skills.</p>
+                <p>Apart from technology, I enjoy bike riding and athletics. I believe that continuous learning and practical projects are important for developing strong technical skills.</p>
+            </div>
+        </div>
+    </section>
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-container">
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Creating structured and semantic web pages.</p>
+            </div>
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <p>Designing attractive and responsive websites.</p>
+            </div>
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Creating interactive and dynamic web applications.</p>
+            </div>
+            <div class="skill-card">
+                <h3>React</h3>
+                <p>Learning and building modern component-based web applications.</p>
+            </div>
+            <div class="skill-card">
+                <h3>Python</h3>
+                <p>Learning Python programming and problem solving.</p>
+            </div>
+        </div>
+    </section>
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section">
+        <h2 class="section-title">My Projects</h2>
+        <div class="project-container">
+            <!-- Weather Project -->
+            <div class="project-card">
+                <img src="./1.jpeg" alt="Weather App" class="project-image">
+                <h3>Weather App</h3>
+                <p> A weather application that provides real-time weather information using a weather API.</p>
+                <div class="tags">
+                    <span>React</span>
+                    <span>API</span>
+                    <span>JavaScript</span>
+                </div>
+                <a href="https://www.google.com/search?q=weather" class="btn" target="_blank">Check Weather</a>
+            </div>
+            <!-- Calculator Project -->
+            <div class="project-card">
+                <img src="./calculator.png" alt="Calculator App" class="project-image">
+                <h3>Calculator App</h3>
+                <p>A simple calculator application for performing basic mathematical operations.</p>
+                <div class="tags">
+                    <span>JavaScript</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                </div>
+                <a href="https://www.google.com/search?q=calculator" class="btn" target="_blank">Go Calculate</a>
+            </div>
+        </div>
+    </section>
+    <!-- EDUCATION SECTION -->
+    <section id="education" class="section">
+        <h2 class="section-title">Education</h2>
+        <div class="education-card">
+            <h3>Bachelor of Technology </h3>
+            <h4>Computer Science Engineering</h4>
+            <p><strong>Ramaiah University of Applied Sciences</strong></p>
+            <p>Currently pursuing my undergraduate degree.</p>
+        </div>
+    </section>
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section contact-section">
+        <h2 class="section-title">Contact Me</h2>
+        <p>Interested in connecting with me? Feel free to reach out!</p>
+        <div class="contact-info">
+            <p><strong>Email:</strong><a href="mailto:25etcs002331@msruas.ac.in">25etcs002331@msruas.ac.in</a></p>
+        </div>
+        <div class="social-links">
+            <a href="https://github.com/mthejas2020-beep"target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/thejas-m-b57481413/" target="_blank">LinkedIn</a>
+        </div>
+    </section>
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; <span claas="footer-year"></span> Thejas M. All Rights Reserved.</p>
+        <p><a href="#home" style="color:white; text-decoration:none;">Back to Top</a></p>
+    </footer>
+    <script src="./script.js" ></script>
+</body>
+</html>

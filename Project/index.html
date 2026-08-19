@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thejas</title>
+    <meta name="description" content="Student at Ramaiah University">
+    <meta name="keywords" content="web developer, react, developer, full stack">
+
+    <!-- Open graph for whatsapp, facebook, LinkedIn -->
+    <meta property="og:title" content="Thejas M">
+    <meta property="og:description" content="Student at Ramaiah University">
+    <meta property="og:image" content="path/to/image.jpg">
+    <meta property="og:type" content="https://yourwebsite.com">
+
+    <!-- twitter card -->
+    <meta name="twitter:card" content="large_image">
+    <meta name="twitter:title" content="Thejas M">
+    <meta name="twitter:description" content="Student at Ramaiah University">
+    
+    <link rel="shortcut icon" href="./weather.webp" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER + navigation -->
+     <header class="site-header">
+        <nav class="navbar">
+            <div class ="logo" ><h1>Welcome</h1></div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+     </header>
+
+     <!-- MAIN CONTENT -->
+      <main>
+        <!-- HERO SECTION -->
+         <section class="hero-section" id="hero">
+            <h1 class="hero-title">Hello, I'm Thejas</h1>
+            <p class="tagline">I'm a passionate about web development and technology.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View my work</a>
+                
+                <a href="#contact" class="btn btn-secondary">Contact me</a>
+            </div> 
+         </section>
+
+         <!-- ABOUT SECTION -->
+          <section class="about-section" id="about">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <figure>
+                    <img src="./my.jpeg" alt=" Profile-figure" width="200" height="200">
+                    <figcaption>Thejas M</figcaption>
+                </figure>
+                <div class="about-text">
+                    <p>I love creating responsive and user-friendly websites. </p>
+                </div>
+            </div>
+          </section>
+
+          <!-- SKILLS SECTION -->
+           <section class="skills-section" id="skills">
+            <h2> Skills</h2>
+            <div class ="skills-grid">
+                <div class="skill-item">HTML</div>
+                <div class="skill-item">CSS</div>
+                <div class="skill-item">JavaScript</div>
+                <div class="skill-item">REACT</div>
+                <div class="skill-item">Python</div>
+                
+            </div>
+            </section>
+
+            <!-- PROJECTS SECTION -->
+             <section class="projects-section" id="projects">
+                <h2> My Projects</h2>
+                <div class ="project-grid">
+                    <article class="project-card">
+                        <img Src="./1.jpeg" alt="weather image" width="200" height="300">
+                        
+                        <h3> Weather App</h3>
+                        <p>Real Time Weather Information</p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <br>
+                            <span class="tag">API</span>
+                        </div>
+                        
+                        <a href="https://www.bing.com/search?q=weather+&qs=n&form=QBRE&sp=-1&lq=0&pq=weather+&sc=12-8&sk=&cvid=B96A069AC1FD47449D1E3B6861B0E614" class="btn" target="_blank">Check Live Weather</a>
+                        
+                        
+                        
+                    </article>
+                    
+                    
+                    <div class ="project-grid">
+                    <article class="project-card">
+                        <img Src="./calculator.png" alt="calculator image" width="200" height="300">
+                        
+                        <h3> Calculator App</h3>
+                        <p>Simple Calculator with Basic Operations</p>
+                        <div class="project-tags">
+                            <span class="tag">JavaScript</span>
+                            <br>
+                            <span class="tag">API</span>
+                        </div>
+                        <div class="project-tags">
+                        <a href="https://www.bing.com/search?qs=AS&pq=ca&sk=CSYN1UAS8LS2AS8FT1&sc=25-2&pglt=299&q=calculator&cvid=f5f8f4957f7a44b4b9530319ab8c8781&gs_lcrp=EgRlZGdlKgYIAxAAGEAyBggAEEUYOTIGCAEQABhAMgYIAhAuGEAyBggDEAAYQDIGCAQQRRg9MgYIBRBFGD0yBggGEEUYPTIGCAcQRRg8MgYICBBFGDzSAQgzMTk4ajBqN6gCALACAA&FORM=ANNTA1&ucpdpc=UCPD&PC=SCOODB" class="btn" target="_blank">Go Calculate</a>
+                        </div>
+
+                    </article>
+                </div>
+
+             </section>
+
+             <!-- CONTACT SECTION -->
+              <section id="contact" class="contact-section">
+                <h2> Get In Touch</h2>
+                <p>Have a question or want to work together? Feel free to reach out!</p>
+                <form action="">
+                    <div class="form-gorup">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-gorup">
+                        <address>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </address>
+                    </div>
+                     <div class="form-group">
+                        <label for="subject">Subject:</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Select a subject</option>
+                            <option value="web development">I want to hire you for web development</option>
+                            <option value="ui-ux design">I want to collaborate on UI/UX design</option>
+                            
+                        </select>
+                     </div>
+                    <div class="form-gorup">
+                        <label for="message">Message:</label>
+                        <textarea name="message" id="message" rows="1" cols="20" placeholder="Tell me about my project..." required></textarea>
+                    </div class="form-gorup">
+                    <button type="Submit">Send Message</button>
+                    <div>
+                     <p>Email: <a href="mailto:25etcs002331@msruas.ac.in">25etcs002331@msruas.ac.in</a></p>
+                    </div>
+                </form>
+                
+
+              </section>
+              <footer>
+                <p> &copy; 2026 Thejas M. All rights reserved.</p>
+                <nav>
+                    <a href="https://www.linkedin.com/in/thejas-m-b57481413/" target="_blank">LinkedIn</a>
+                    
+                    <a href="https://github.com/mthejas2020-beep" target="_blank">GitHub</a>
+                    <p><a href="#hero">Back to Top</a></p>
+                </nav>
+              </footer>
+
+
+      </main>
+</body>
+</html>

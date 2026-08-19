@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .one {
+            color: red;
+            background-color: yellow;
+        }
+        .one:hover {
+            color: blue;
+            background-color: green;
+        }
+        .box {
+            width: 200px;
+            height: 200px;
+            color: white;
+            background-color: lightblue;
+            align-items: center;
+            display: flex;
+            justify-content: center;
+            border: 4px solid black;
+            border-radius: 10px;
+
+        }
+        .transition-box:hover{
+            background-color: darkorchid;
+            box-shadow: 0 5px 30px red;
+            transition: background-color 2s ease, box-shadow 1s ease;
+        }
+        .animation-box:hover{
+            background-color: darksalmon;
+            box-shadow: 0 5px 30px green;
+            transition: all 1s ease;
+        }
+    </style>
+</head>
+<body>
+    <div class="one">Hello</div>
+    <div class="container">
+        <div class="box animation-box">I fade and Slide Up</div>
+        <div class="box transition-box">Hover me</div>
+    </div>
+</body>
+</html>
